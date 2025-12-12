@@ -5,7 +5,7 @@
 
 - 💬 Ask me about **Python, Solidity, C/C++, Model-Training**
 
-- 📫 How to reach me **luckyraj993141@gmail.com**
+- 📫 How to reach me **lakshaykumarraj@gmail.com**
 
 - ⚡ Fun fact **Never settle**
 
